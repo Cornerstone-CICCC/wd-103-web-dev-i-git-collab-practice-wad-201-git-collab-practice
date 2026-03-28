@@ -97,3 +97,7 @@ You are working on our collaborative single-page website. Each student is in cha
 - **S1 and S2:** Your collaborative Git exercise with conflict resolution is complete!
 
 > **Note:** HTML code conflicts can be tricky because breaking a single tag can break the entire webpage's design! Conflict resolution involves careful consideration, especially around syntax. In real-world scenarios, team members should communicate directly while resolving to ensure no functional Javascript triggers or Tailwind classes are lost in the process!
+
+
+Name: Uno
+Favorite Food: Sushi
